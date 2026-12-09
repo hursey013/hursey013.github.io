@@ -1,0 +1,54 @@
+name: Build and deploy site
+
+on:
+  pull_request:
+  push:
+    branches: [src]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
+        with:
+          bundler-cache: true
+      - name: Audit Ruby dependencies
+        run: bundle exec bundler-audit check --update
+      - name: Build and check the site
+        env:
+          JEKYLL_ENV: production
+        run: |
+          bundle exec jekyll build --strict_front_matter
+          test -s _site/index.html
+          test -s _site/assets/css/style.css
+          test -s _site/assets/images/photo.jpg
+          test -s _site/favicon.svg
+          test ! -e _site/resume.pdf
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/src'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+
+  deploy:
+    if: github.ref == 'refs/heads/src'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

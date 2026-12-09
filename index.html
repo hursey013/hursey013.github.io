@@ -1,17 +1,17 @@
 ---
-title: UX / Front end developer
+title: Software & digital services
 layout: default
 ---
 
-<header class="bg-white w-full lg:w-1/3 p-8 lg:p-12 xl:flex xl:justify-end">
-  <div class="lg:max-w-sm xl:my-auto">
-    <img src="assets/images/photo.jpg" class="w-16 rounded-full mb-2" alt="Photo of Brian Hurst">
-    <h1 class="font-semibold text-grey-darkest text-3xl tracking-tight leading-none"><a href="/" class="font-semibold text-grey-darkest text-3xl tracking-tight leading-none no-underline">{{ site.title }}</a></h1>
-    <span class="block mb-8 uppercase divider">{{ page.title }}</span>
-    <p class="mb-8 text-lg leading-loose">Hello! I'm a multi-disciplined designer &amp; developer based in <a href="https://goo.gl/maps/vZsgyxQLNnA2">Charlottesville, VA</a>. I currently work with the awesome folks at <a href="https://18f.gsa.gov">18F</a> to deliver better government services through technology and design. Prior to that, I spent time working in the <a href="https://www.defense.gov/">Department of Defense</a> as well as <a href="http://pima.gov">local government</a>, during which time I founded <a href="http://piopost.com">PIOpost</a> &mdash; a social media management platform for public safety agencies.</p>
+<header class="profile">
+  <div class="profile-inner">
+    <img src="{{ '/assets/images/photo.jpg' | relative_url }}" class="profile-photo" alt="Photo of Brian Hurst">
+    <h1 class="profile-name"><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></h1>
+    <span class="profile-role">{{ page.title | escape }}</span>
+    <p class="profile-bio">Hello! I’m a software engineer based in Charlottesville, VA. I lead <a href="https://cloud.gov/pages/">Cloud.gov Pages</a> and Pages Studio at <a href="https://www.gsa.gov/">GSA</a>, where I help federal teams build accessible websites and give them the tools and support to run their own sites with confidence. Before that, I worked on <a href="https://www.login.gov/">Login.gov</a> and many other high-impact projects at <a href="https://18f.org/">18F</a>. I got my start in local government with Pima County, building web tools and helping staff keep the public informed. At home, I like tinkering with little projects and sharing them as open source.</p>
     {% include social.html %}
   </div>
 </header>
-<main class="w-full lg:w-2/3 p-8 lg:p-12 xl:max-w-2xl xl:my-auto">
+<main class="selected-work">
   {% include projects.html %}
 </main>
