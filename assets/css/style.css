@@ -1,0 +1,298 @@
+:root {
+  --page-background: #f1f5f8;
+  --surface: #fff;
+  --text: #606f7b;
+  --heading: #3d4852;
+  --muted: #8795a1;
+  --border: #dae1e7;
+  --accent: #6574cd;
+  --accent-light: #7886d7;
+  --accent-pale: #e6e8ff;
+  --link: #5661b3;
+  --link-hover: #2f365f;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page-background);
+  color: var(--text);
+  font-family: "Source Sans Pro", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans",
+    "Helvetica Neue";
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--link);
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+.site-frame {
+  border-top: 8px solid var(--accent-light);
+}
+
+.profile,
+.selected-work {
+  width: 100%;
+  padding: 2rem;
+}
+
+.profile {
+  background: var(--surface);
+}
+
+.profile-photo {
+  width: 4rem;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: .5rem;
+  border-radius: 50%;
+}
+
+.profile-name {
+  color: var(--heading);
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -.05em;
+}
+
+.profile-name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.profile-name a:hover {
+  color: var(--link-hover);
+}
+
+.profile-role {
+  display: block;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+}
+
+.profile-role::after {
+  display: block;
+  width: 3rem;
+  height: .25rem;
+  margin-top: 2rem;
+  border-radius: .25rem;
+  background: var(--border);
+  content: "";
+}
+
+.profile-bio {
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+  line-height: 2;
+}
+
+.social-links,
+.project-list,
+.project-skills {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.social-links {
+  white-space: nowrap;
+}
+
+.social-links li {
+  display: inline-block;
+  margin-right: .5rem;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .75rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-pale);
+  transition: background-color .3s ease;
+}
+
+.social-links a:hover {
+  background: var(--link);
+}
+
+.social-links svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  stroke: currentColor;
+}
+
+.work-heading {
+  margin-bottom: 1rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -1rem -2rem;
+}
+
+.project-item {
+  display: flex;
+  width: 100%;
+  padding-inline: 1rem;
+  margin-bottom: 2rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: .25rem;
+  background: var(--surface);
+  box-shadow: 0 2px 4px rgb(0 0 0 / 10%);
+  text-decoration: none;
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 5px 4px rgb(0 0 0 / 10%);
+  color: var(--link);
+  transform: translateY(-2px);
+}
+
+.project-title {
+  font-weight: 600;
+}
+
+.project-domain {
+  display: flex;
+  align-items: center;
+  margin-bottom: .5rem;
+  color: var(--muted);
+  font-size: .875rem;
+  font-style: italic;
+}
+
+.project-domain svg {
+  width: 1rem;
+  height: 1rem;
+  margin-left: .25rem;
+  opacity: 0;
+  stroke: currentColor;
+  transition: opacity .3s ease;
+}
+
+.project-card:hover .project-domain svg {
+  opacity: 1;
+}
+
+.project-description {
+  flex-grow: 1;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+.project-skills-heading,
+.project-skills li {
+  color: var(--text);
+  font-size: .875rem;
+}
+
+.project-skills-heading {
+  font-weight: 600;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.project-skills li {
+  display: inline;
+  font-style: italic;
+}
+
+@media (min-width: 576px) {
+  .project-item {
+    width: 50%;
+  }
+}
+
+@media (min-width: 992px) {
+  .site-frame {
+    display: flex;
+    min-height: 100vh;
+  }
+
+  .profile,
+  .selected-work {
+    padding: 3rem;
+  }
+
+  .profile {
+    width: 33.33333%;
+  }
+
+  .profile-inner {
+    max-width: 30rem;
+  }
+
+  .selected-work {
+    width: 66.66667%;
+  }
+}
+
+@media (min-width: 1600px) {
+  .profile {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .profile-inner,
+  .selected-work {
+    margin-block: auto;
+  }
+
+  .selected-work {
+    max-width: 70rem;
+  }
+
+  .project-item {
+    width: 33.33333%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-links a,
+  .project-card,
+  .project-domain svg {
+    transition: none;
+  }
+
+  .project-card:hover {
+    transform: none;
+  }
+}
