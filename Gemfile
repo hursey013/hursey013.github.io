@@ -1,3 +1,9 @@
-source 'https://rubygems.org'
+source "https://rubygems.org"
 
-gem "jekyll", github: "jekyll/jekyll"
+ruby "~> 3.4.0"
+
+gem "jekyll", "~> 4.4.1"
+
+group :development do
+  gem "bundler-audit", "~> 0.9"
+end

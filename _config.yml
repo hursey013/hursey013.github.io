@@ -8,19 +8,5 @@ defaults:
       layout: "default"
 
 exclude:
-  - assets/css
-  - assets/js
-  - Gemfile*
-  - node_modules
-  - package*.json
+  - README.md
   - resume.pdf
-  - tailwind.js
-  - vendor
-  - webpack.config.js
-
-include:
-  - .circleci
-
-keep_files:
-  - assets/css
-  - assets/js
