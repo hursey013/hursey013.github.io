@@ -13,6 +13,7 @@ exclude:
   - Gemfile*
   - node_modules
   - package*.json
+  - resume.pdf
   - tailwind.js
   - vendor
   - webpack.config.js

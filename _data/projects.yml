@@ -1,67 +1,55 @@
-- name: FindTreatment.gov
-  href: https://findtreatment.gov
-  description: Find state-licensed treatment near you for addiction and substance use disorder
+- name: Councils.gov
+  href: https://councils.gov/
+  description: >-
+    Led the effort to consolidate nine websites for 11 federal councils into one
+    site. Council staff can now publish their own updates.
   tags:
-    - Places API
-    - React
-    - React Router
-    - Redux
-    - Redux Form
-    - Tailwind CSS
-    - styled-components
-- name: A Guide to the Paperwork Reduction Act
-  href: https://pra.digital.gov
-  description: A resource to help federal employees comply with the Paperwork Reduction Act (PRA)
-  tags:
-    - Gulp
-    - Federalist
-    - Jekyll
+    - Astro
+    - Decap CMS
     - USWDS
+- name: Cloud.gov Pages
+  href: https://cloud.gov/pages/
+  description: >-
+    I lead the publishing platform and its Studio team. I built a shared toolkit
+    so we can reuse the same design components, editing tools, and build setup
+    across sites.
+  tags:
+    - CI/CD
+    - Eleventy
+    - USWDS
+- name: OSC.gov
+  href: https://osc.gov/
+  description: >-
+    I led the rebuild of the U.S. Office of Special Counsel’s website and added
+    search and filters to make public files and press releases easier to find.
+  tags:
+    - Accessibility
+    - Eleventy
+    - Pagefind
 - name: BudgetDuo
-  href: https://budgetduo.com
-  description: Calculate how much you and your partner should contribute towards shared expenses
+  href: https://budgetduo.com/
+  description: >-
+    I built BudgetDuo to help couples figure out how much each person should chip
+    in for shared expenses.
   tags:
-    - React
-    - Redux
     - Firebase
-    - Tailwind CSS
-    - styled-components
-    - dinero.js
-- name: Plainlanguage.gov
-  href: https://plainlanguage.gov
-  description: A resource to help federal employees write in plain language and comply with the Plain Writing Act of 2010
+    - React
+    - GitHub Actions
+- name: Above Cville
+  href: https://bsky.app/profile/abovecville.bsky.social
+  description: >-
+    What’s flying over Charlottesville? I built a bot that watches local aircraft
+    data and posts to Bluesky when something interesting goes by.
   tags:
-    - Federalist
-    - Github
-    - Jekyll
-    - IA
-    - Research
-    - Sass
-    - Training
-    - USWDS
-    - UX
-    - Webpack
-- name: login.gov
-  href: https://login.gov
-  description: Simple, secure access to government services online
+    - Bluesky API
+    - Docker
+    - Node.js
+- name: Memories
+  href: https://github.com/hursey013/memories
+  description: >-
+    I built a little Node.js app that sends you a photo from this day in years
+    past. It connects to Synology Photos and surfaces your best shots.
   tags:
-    - Basscss
-    - CI
-    - Federalist
-    - Github
-    - i18n
-    - Javascript
-    - Jekyll
-    - Research
-    - Ruby on Rails
-    - UX
-    - Sass
-    - Wireframes
-- name: Raspberry Pi Calendar
-  href: https://photos.app.goo.gl/cZdq9qR5FsoaxPKh1
-  description: Digital display for combined view of family's Google Calendars
-  tags:
-    - DakBoard
-    - Python
-    - Raspberry Pi
-    - Shell
+    - Apprise
+    - Docker
+    - Node.js
